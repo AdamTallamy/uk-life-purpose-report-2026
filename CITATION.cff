@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "UK Life Purpose Report 2026: The Meaning Gap (open data)"
+authors:
+  - family-names: Tallamy
+    given-names: Adam
+    orcid: "https://orcid.org/0009-0003-9095-8799"
+    affiliation: "Adam Tallamy Ltd"
+date-released: 2026-12-01
+license: CC-BY-4.0
+url: "https://adamtallamy.com/life-purpose/uk-life-purpose-report"
+type: dataset
+keywords:
+  - life purpose
+  - meaning in life
+  - United Kingdom
+  - survey data
+  - Opinium
