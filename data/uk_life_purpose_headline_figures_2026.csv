@@ -1,0 +1,21 @@
+question_id,question,answer,group,base_unweighted,percent
+Q5,"Considering the concept of life purpose, which best describes your views?",I know what my life purpose is,All UK adults,2000,32
+Q5 and Q8,"Considering the concept of life purpose, which best describes your views?","I know what my life purpose is, and am living it fully",All UK adults,2000,11
+Q5,"Considering the concept of life purpose, which best describes your views?",I know what my life purpose is,Under 30s (18 to 29),390,31
+Q5,"Considering the concept of life purpose, which best describes your views?",I know what my life purpose is,65 and over,446,31
+Q5,"Considering the concept of life purpose, which best describes your views?","I don't know what my life purpose is, but have actively tried to find out",All UK adults,2000,14
+Q5,"Considering the concept of life purpose, which best describes your views?","I don't know what my life purpose is, but have actively tried to find out",Under 30s (18 to 29),390,26
+Q5,"Considering the concept of life purpose, which best describes your views?","I don't know what my life purpose is, but have actively tried to find out",65 and over,446,4
+Q4,"Thinking about your life as a whole, how much meaning would you say it has at the moment?",A great deal,All UK adults,2000,30
+Q4,"Thinking about your life as a whole, how much meaning would you say it has at the moment?",A great deal,People who know their life purpose,660,49
+Q4,"Thinking about your life as a whole, how much meaning would you say it has at the moment?",A great deal,People who don't know their life purpose,826,19
+Q4,"Thinking about your life as a whole, how much meaning would you say it has at the moment?",NET: A great deal or quite a lot,All UK adults,2000,57
+Q4,"Thinking about your life as a whole, how much meaning would you say it has at the moment?",NET: Not very much or none at all,All UK adults,2000,13
+Q7,"What, if anything, would you say gives your life purpose? (multiple answers allowed)",Loved ones,Adults who believe life has a purpose,1705,67
+Q7,"What, if anything, would you say gives your life purpose? (multiple answers allowed)",Work,Adults who believe life has a purpose,1705,23
+Q10,"Who or what, if anything, do you rely on the most for guidance on life's big questions?",Family,All UK adults,2000,37
+Q10,"Who or what, if anything, do you rely on the most for guidance on life's big questions?",AI tools such as ChatGPT,All UK adults,2000,4
+Q10,"Who or what, if anything, do you rely on the most for guidance on life's big questions?",A therapist or coach,All UK adults,2000,3
+Q10,"Who or what, if anything, do you rely on the most for guidance on life's big questions?",I don't look for guidance on life's big questions,All UK adults,2000,24
+Q1,Do you expect AI to fully or partially replace your job in the next ten years?,NET: Fully or partially replace,Adults in work,1306,20
+Q1,Do you expect AI to fully or partially replace your job in the next ten years?,Fully replace,Adults in work,1306,4
