@@ -8,7 +8,7 @@ CSV files from a 2,000-person Opinium survey of UK adults (October 2026) on whet
 
 ## Data
 
-- `data/uk_life_purpose_headline_figures_2026.csv`: 20 headline figures for UK adults, with question wording, group, unweighted base and percentage.
+- `data/uk_life_purpose_headline_figures_2026.csv`: 21 headline figures for UK adults, with question wording, group, unweighted base and percentage.
 - `data/uk_life_purpose_by_region_2026.csv`: the 12 UK nations and regions plus the UK total (ONS ITL1 codes, bases, margins of error, small-base flag).
 
 ## Method

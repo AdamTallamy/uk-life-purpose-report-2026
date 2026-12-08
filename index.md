@@ -15,15 +15,16 @@ Open figures from the UK Life Purpose Report 2026: The Meaning Gap, a nationally
 
 | File | What it holds |
 |---|---|
-| [uk_life_purpose_headline_figures_2026.csv](data/uk_life_purpose_headline_figures_2026.csv) | 20 headline figures for UK adults, with the exact question wording, group and unweighted base |
+| [uk_life_purpose_headline_figures_2026.csv](data/uk_life_purpose_headline_figures_2026.csv) | 21 headline figures for UK adults, with the exact question wording, group and unweighted base |
 | [uk_life_purpose_by_region_2026.csv](data/uk_life_purpose_by_region_2026.csv) | One row for each of the 12 UK nations and regions plus the UK total, with ONS ITL1 codes, bases and margins of error |
 
-## Five numbers worth knowing
+## Numbers worth knowing
 
 - **About a third (32%)** of UK adults say they know their life purpose, and **one in nine (11%)** say they know it and are living it fully.
 - **13%** say their life has little or no meaning, roughly 7.3 million adults.
 - Of people who know their purpose, **49%** say life has a great deal of meaning. Of people who don't, **19%** say the same. The two go together; the survey does not show which drives which.
 - **Six times as many under-30s as over-65s** have actively tried to find their purpose (26% against 4%).
+- **Nearly one in six UK adults (16%)** say there is no such thing as a life purpose. Among over-65s it is nearly one in three (31%), against 5% of under-30s.
 - More UK adults rely most on AI tools such as ChatGPT (4%) than on a therapist or coach (3%) for guidance on life's big questions. It might look like a small gap, but the gap is real, not chance: there's only about a 1 in 100 chance of a gap that size happening by luck, and Opinium confirmed it is statistically significant.
 
 ## How the survey was done
