@@ -1,5 +1,5 @@
 region,itl1_code,nation,base_all_adults_unweighted,moe_95_all_adults_pct_points,know_life_purpose_pct,dont_know_actively_tried_pct,dont_know_wondered_never_tried_pct,dont_know_never_thought_about_it_pct,no_such_thing_as_life_purpose_pct,know_and_living_it_fully_pct,life_has_great_deal_or_quite_a_lot_of_meaning_pct,life_has_little_or_no_meaning_pct,rely_most_on_family_pct,rely_most_on_friends_pct,rely_most_on_religion_or_faith_pct,rely_most_on_ai_tools_pct,rely_most_on_therapist_or_coach_pct,rely_most_on_books_or_podcasts_pct,dont_look_for_guidance_pct,base_working_adults_unweighted,expect_ai_to_replace_job_fully_or_partly_pct,small_sample_note
-United Kingdom (all),UK,UK,2000,2.2,32,14,14,12,,11,57,13,37,12,10,4,3,3,24,1306,20,
+United Kingdom (all),UK,UK,2000,2.2,32,14,14,12,16,11,57,13,37,12,10,4,3,3,24,1306,20,
 Scotland,TLM,Scotland,158,7.8,34,13,12,14,18,12,60,10,46,13,9,3,1,2,21,106,17,
 Northern Ireland,TLN,Northern Ireland,83,10.8,35,13,19,13,14,11,59,14,34,17,18,3,3,2,16,52,14,Small sample: treat as indicative
 North East,TLC,England,102,9.7,30,6,10,10,21,11,66,9,42,8,8,2,1,1,29,53,15,Small sample: treat as indicative
